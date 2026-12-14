@@ -6,21 +6,21 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Secure ESP32-based embedded system demonstrating practical IoT security.
+> ESP32 IoT security project (Arduino/C++): Send data over MQTT with TLS and per-device certificates instead of plain HTTP
 
-An **ESP32 IoT security** project focused on secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+An **ESP32 IoT security** project focused on transport encryption, device identity, mitm resistance.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
 
 ---
 
 ## Concept
-Secure ESP32-based embedded system demonstrating practical IoT security.
+Send data over MQTT with TLS and per-device certificates instead of plain HTTP.
 
 ## Security Angle
-Secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+Transport encryption, device identity, MITM resistance.
 
 ## Hardware
-`ESP32`
+`ESP32, DS18B20`
 
 ## Architecture & Data Flow
 
@@ -53,8 +53,13 @@ Encrypted-MQTT-TLS-Telemetry/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Encrypted Sensor Telemetry (MQTT/TLS) · ESP32 · ESP32, DS18B20 · Transport encryption, device identity, MITM resistance. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `encrypted` `mqtt` `tls` `telemetry`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `mqtt` `tls` `encryption` `telemetry` `encrypted`
 
 ---
 
