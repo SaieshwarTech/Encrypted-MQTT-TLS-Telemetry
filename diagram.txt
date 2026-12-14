@@ -1,0 +1,13 @@
+Encrypted Sensor Telemetry (MQTT/TLS)
+=====================================
+
+   +-----------------+     +-------------------+     +------------------+
+   | DS18B20 (1-Wire | --> |      ESP32        | --> | MQTT/TLS -> Brok |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
